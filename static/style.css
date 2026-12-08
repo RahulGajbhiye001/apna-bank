@@ -1,0 +1,218 @@
+/* Login & Transfer Box */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+}
+
+input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 12px auto;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+button {
+    width: 97%;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Latest Full Website Dashboard Layout */
+body.web-body {
+    display: block;
+    background-color: #f1f5f9;
+    margin: 0;
+    height: auto;
+}
+
+.navbar {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logout-btn {
+    background-color: #dc2626;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.main-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.welcome-heading {
+    font-size: 26px;
+    color: #0f172a;
+    margin: 0 0 15px 0;
+}
+
+.web-balance-card {
+    background: linear-gradient(135deg, #1d4ed8, #1e3a8a);
+    color: white;
+    padding: 25px 35px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.web-balance-card p {
+    margin: 0 0 5px 0;
+    opacity: 0.9;
+}
+
+.acc-num {
+    margin: 5px 0 0 0;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.web-balance-card h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.section-title {
+    margin: 30px 0 15px 0;
+    color: #1e293b;
+}
+
+.services-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    flex: 1;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+}
+
+.icon-circle {
+    width: 55px;
+    height: 55px;
+    background-color: #eff6ff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    margin: 0 auto 12px auto;
+}
+
+.service-card h4 {
+    margin: 8px 0;
+    color: #0f172a;
+}
+
+.service-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}
+/* Transaction History Expandable Rows Style */
+.history-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.history-row {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 15px 10px;
+}
+
+.history-row summary {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+.row-details {
+    margin-top: 12px;
+    padding: 12px 15px;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.row-details p {
+    margin: 6px 0;
+    color: #334155;
+    font-size: 15px;
+}
+/* Profile Page 10 Large Widgets Style */
+.profile-container {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.profile-widget {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #2563eb;
+    padding: 22px 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.w-label {
+    font-size: 17px;
+    color: #475569;
+    font-weight: bold;
+}
+
+.w-value {
+    font-size: 18px;
+    color: #0f172a;
+    font-weight: bold;
+}

@@ -1,0 +1,39 @@
+
+<!-- ApnaBank Transaction History Page (Expandable Single-Column Rows) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ApnaBank - Transaction History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="web-body">
+
+    <nav class="navbar">
+        <div class="logo">ApnaBank</div>
+        <a href="/dashboard" class="logout-btn" style="background-color: #2563eb;">← Back</a>
+    </nav>
+
+    <div class="main-container">
+        <h2 class="welcome-heading">Transaction History</h2>
+
+        <div class="history-box">
+            {% if transactions %}
+                {% for t in transactions %}
+                    <details class="history-row">
+                        <summary>{{ t.name }}</summary>
+                        <div class="row-details">
+                            <p><strong>Account No:</strong> {{ t.acc_no }}</p>
+                            <p><strong>Date & Time:</strong> {{ t.time }}</p>
+                            <p><strong>Amount:</strong> {{ t.amount }}</p>
+                        </div>
+                    </details>
+                {% endfor %}
+            {% else %}
+                <p style="text-align: center; color: #64748b;">No transactions yet.</p>
+            {% endif %}
+        </div>
+    </div>
+
+</body>
+</html>

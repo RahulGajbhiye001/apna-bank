@@ -1,0 +1,27 @@
+
+<!-- ApnaBank Fund Transfer Page (With Receiver Name Input) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ApnaBank - Fund Transfer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="login-box">
+        <h2>Fund Transfer</h2>
+        <p>Available Balance: <strong>₹ {{ balance }}</strong></p>
+
+        <form method="POST">
+            <input type="text" name="name" placeholder="Receiver Name (For Send)">
+            <input type="text" name="acc_no" placeholder="Receiver Account No">
+            <input type="number" name="amount" placeholder="Enter Amount (₹)" required>
+            
+            <button type="submit" name="action" value="send" style="margin-bottom: 10px;">Send Money</button>
+            <button type="submit" name="action" value="deposit" style="background-color: #16a34a;">Deposit Money</button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+
+<!-- ApnaBank Dashboard (Displays Logged-In User's Own Name, Account No & Balance) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ApnaBank - Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="web-body">
+
+    <nav class="navbar">
+        <div class="logo">ApnaBank</div>
+        <a href="/logout" class="logout-btn">Logout</a>
+    </nav>
+
+    <div class="main-container">
+        <h2 class="welcome-heading">Welcome back, {{ user.username }} 👋</h2>
+
+        <div class="web-balance-card">
+            <div>
+                <p>Account Number</p>
+                <h2 class="acc-num">{{ user.acc_no }}</h2>
+            </div>
+            <div class="balance-amount">
+                <p>Available Balance</p>
+                <h1>₹ {{ user.balance }}</h1>
+            </div>
+        </div>
+
+        <h3 class="section-title">Quick Banking Services</h3>
+        
+        <div class="services-grid">
+            <a href="/transfer" style="text-decoration: none; color: inherit; flex: 1;">
+                <div class="service-card">
+                    <div class="icon-circle">💸</div>
+                    <h4>Fund Transfer</h4>
+                    <p>Send or deposit money instantly</p>
+                </div>
+            </a>
+
+            <a href="/history" style="text-decoration: none; color: inherit; flex: 1;">
+                <div class="service-card">
+                    <div class="icon-circle">📜</div>
+                    <h4>Transaction History</h4>
+                    <p>View your recent passbook entries</p>
+                </div>
+            </a>
+
+            <a href="/profile" style="text-decoration: none; color: inherit; flex: 1;">
+                <div class="service-card">
+                    <div class="icon-circle">👤</div>
+                    <h4>My Profile</h4>
+                    <p>Check account details & settings</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

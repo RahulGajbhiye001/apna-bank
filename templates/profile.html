@@ -1,0 +1,73 @@
+
+<!-- ApnaBank My Profile Page (Dynamic User Details in 10 Widgets) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ApnaBank - My Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="web-body">
+
+    <nav class="navbar">
+        <div class="logo">ApnaBank</div>
+    </nav>
+
+    <div class="main-container">
+        <h2 class="welcome-heading">My Profile</h2>
+
+        <div class="profile-container">
+            <div class="profile-widget">
+                <span class="w-label">1. Account Holder Name</span>
+                <span class="w-value">{{ user.username }}</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">2. Account Number</span>
+                <span class="w-value">{{ user.acc_no }}</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">3. IFSC Code</span>
+                <span class="w-value">APNA0001024</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">4. Account Type</span>
+                <span class="w-value">Savings Account</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">5. Email Address</span>
+                <span class="w-value">{{ user.username }}@apnabank.com</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">6. Mobile Number</span>
+                <span class="w-value">+91 98765 43210</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">7. KYC Status</span>
+                <span class="w-value" style="color: #16a34a;">Verified ✅</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">8. Debit Card Status</span>
+                <span class="w-value" style="color: #2563eb;">Active</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">9. Linked UPI ID</span>
+                <span class="w-value">{{ user.username }}@apnabank</span>
+            </div>
+
+            <div class="profile-widget">
+                <span class="w-label">10. Home Branch</span>
+                <span class="w-value">Nagpur Main Branch</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
